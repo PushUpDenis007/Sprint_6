@@ -26,8 +26,6 @@ def accept_cookies(driver):
 
 @pytest.fixture
 def main_page(driver):
-    #page = MainPageScooter(driver)
-    #page.close_coockie_window()
     return MainPageScooter(driver)
 
 @pytest.fixture
